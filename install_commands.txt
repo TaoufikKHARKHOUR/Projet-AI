@@ -1,0 +1,16 @@
+# Quick Installation Commands
+
+# After installing Python from https://www.python.org/downloads/
+# and RESTARTING your terminal, run these commands:
+
+# Navigate to project
+cd "c:\Users\Tawfik\Desktop\Projet AI"
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Check system status
+python main.py --status
+
+# Run example
+python example_usage.py
